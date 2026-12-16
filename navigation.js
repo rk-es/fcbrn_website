@@ -25,6 +25,7 @@
                         <li><a href="${homePrefix}#wer-wir-sind">Über uns</a></li>
                         <li><a href="${homePrefix}#konzept">Konzept</a></li>
                         <li><a href="${homePrefix}#mitmachen">Mitmachen</a></li>
+                        <li><a href="${homePrefix}#aktueller-stand">Aktueller Stand</a></li>
                         <li><a href="${homePrefix}#spenden">Spenden</a></li>
                         <li><a href="${homePrefix}#kontakt">Kontakt</a></li>
                         <li><a href="${homePrefix}#formular" class="nav-cta">Kind vormerken</a></li>

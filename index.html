@@ -388,7 +388,10 @@
             </p>
 
             <div class="form-container">
-                <form action="mailto:robert.koenig@fcbrn.de?subject=Interessenbekundung%20Schulplatz" method="post" enctype="text/plain">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="2c64aa6d-943b-4fca-80d8-083031b70dcc">
+                    <input type="hidden" name="subject" value="Schüler-Voranmeldung über fcbrn.de">
+                    <input type="checkbox" name="botcheck" style="display: none;">
                     <div class="form-grid">
                         <div class="form-group">
                             <label for="eltern_name">Name der Eltern / Erziehungsberechtigten *</label>
@@ -414,21 +417,13 @@
                             <label for="einschulung">Geplantes Einschulungsjahr / Klassenstufe *</label>
                             <select id="einschulung" name="Einschulungsjahr" required>
                                 <option value="">Bitte wählen...</option>
-                                <option value="Schuljahr 2027/2028, Klasse 1">Schuljahr 2027/2028, Klasse 1</option>
-                                <option value="Schuljahr 2027/2028, Klasse 2">Schuljahr 2027/2028, Klasse 2</option>
-                                <option value="Schuljahr 2027/2028, Klasse 3">Schuljahr 2027/2028, Klasse 3</option>
-                                <option value="Schuljahr 2028/2029, Klasse 1">Schuljahr 2028/2029, Klasse 1</option>
-                                <option value="Schuljahr 2028/2029, Klasse 2">Schuljahr 2028/2029, Klasse 2</option>
-                                <option value="Schuljahr 2028/2029, Klasse 2">Schuljahr 2028/2029, Klasse 3</option>
-                                <option value="Schuljahr 2029/2030, Klasse 1">Schuljahr 2029/2030, Klasse 1</option>
-                                <option value="Schuljahr 2029/2030, Klasse 2">Schuljahr 2029/2030, Klasse 2</option>
-                                <option value="Schuljahr 2029/2030, Klasse 2">Schuljahr 2029/2030, Klasse 3</option>
-                                <option value="Schuljahr 2030/2031, Klasse 1">Schuljahr 2030/2031, Klasse 1</option>
-                                <option value="Schuljahr 2030/2031, Klasse 2">Schuljahr 2030/2031, Klasse 2</option>
-                                <option value="Schuljahr 2030/2031, Klasse 2">Schuljahr 2030/2031, Klasse 3</option>
-                                <option value="Schuljahr 2031/2032, Klasse 1">Schuljahr 2031/2032, Klasse 1</option>
-                                <option value="Schuljahr 2031/2032, Klasse 2">Schuljahr 2031/2032, Klasse 2</option>
-                                <option value="Schuljahr 2031/2032, Klasse 2">Schuljahr 2031/2032, Klasse 3</option>
+                                <option value="Schuljahr 2027/2028, Klasse 1">Schuljahr 2027/28, Klasse 1</option>
+                                <option value="Schuljahr 2027/2028, Klasse 2">Schuljahr 2027/28, Klasse 2</option>
+                                <option value="Schuljahr 2027/2028, Klasse 3">Schuljahr 2027/28, Klasse 3</option>
+                                <option value="Schuljahr 2028/2029, Klasse 1">Schuljahr 2028/29, Klasse 1</option>
+                                <option value="Schuljahr 2029/2030, Klasse 1">Schuljahr 2029/30, Klasse 1</option>
+                                <option value="Schuljahr 2030/2031, Klasse 1">Schuljahr 2030/31, Klasse 1</option>
+                                <option value="Schuljahr 2031/2032, Klasse 1">Schuljahr 2031/32, Klasse 1</option>
                                 <option value="Quereinstieg">Quereinstieg, Details in der Nachricht angeben</option>
                             </select>
                         </div>
@@ -438,15 +433,20 @@
                         <textarea id="nachricht" name="Nachricht" rows="4" placeholder="Fragen, Wünsche oder Anmerkungen an das Gründungsteam..."></textarea>
                     </div>
                     <div class="form-actions">
-                        <button type="submit" class="cta-button cta-button-submit">Unverbindliche Interessenbekundung absenden</button>
+                        <p>
+                            Mit dem Absenden des Formulars erkläre ich mich damit einverstanden, 
+                            dass meine Daten zum Zweck der Bearbeitung meiner Anfrage gespeichert und verarbeitet werden. 
+                            Weitere Informationen findest Du in unserer <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a>.
+                        </p>
+                        <button type="submit" class="cta-button cta-button-submit">Unverbindliche Voranmeldung absenden</button>
                     </div>
                 </form>
             </div>
         </section>
 
         <!-- 06 / AKTUELLER STAND -->
-        <section id="kampagnenstand">
-            <span class="section-tag">06 | Aktuelle Kampagne</span>
+        <section id="aktueller-stand">
+            <span class="section-tag">06 | Aktueller Stand</span>
             <h2>Aktueller Stand</h2>
             <p>
                 Wir möchten im Schuljahr 2027/28 den Schulbetrieb aufnehmen. Da wir mit einem jahrgangsübergreifenden Klassenkonzept starten, 
@@ -479,7 +479,9 @@
                         aria-valuemin="0">
                         <div class="campaign-progress-fill" id="campaignProgressFill"></div>
                     </div>
-                    <p class="campaign-progress-label" id="campaignProgressLabel">0 % des Ziels erreicht</p>
+                    <p class="campaign-progress-label" id="campaignProgressLabel">
+                        0 % des Ziels erreicht
+                    </p>
                 </div>
 
                 <div class="campaign-enrollments">
@@ -586,7 +588,10 @@
             </p>
 
             <div class="form-container form-container-spaced">
-                <form action="mailto:robert.koenig@fcbrn.de?subject=Kontaktanfrage" method="post" enctype="text/plain">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="cce804f7-7099-4876-9629-fcd80ee2c1b1">
+                    <input type="hidden" name="subject" value="Kontaktanfrage über fcbrn.de">
+                    <input type="checkbox" name="botcheck" style="display: none;">
                     <div class="form-grid">
                         <div class="form-group">
                             <label for="kontakt_name">Name *</label>
@@ -609,6 +614,11 @@
                         <label for="kontakt_nachricht">Nachricht *</label>
                         <textarea id="kontakt_nachricht" name="Nachricht" rows="5" placeholder="Wie können wir Ihnen weiterhelfen?" required></textarea>
                     </div>
+                    <p>
+                        Mit dem Absenden des Formulars erkläre ich mich damit einverstanden, 
+                        dass meine Daten zum Zweck der Bearbeitung meiner Anfrage gespeichert und verarbeitet werden. 
+                        Weitere Informationen findest Du in unserer <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a>.
+                    </p>
                     <div class="form-actions form-actions-large">
                         <button type="submit" class="cta-button cta-button-submit">E-Mail senden</button>
                     </div>
