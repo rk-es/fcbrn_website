@@ -1,14 +1,14 @@
 // Diese Werte für die regelmäßige manuelle Aktualisierung anpassen.
 var kampagnenstand = {
     zielbetrag: 200000,
-    aktuellerStand: 13666.75,
+    aktuellerStand: 15526.75,
     voranmeldungen: {
-        "2027": 5,
-        "2028": 5,
-        "2029": 2,
-        "2030": 1
+        "2027": 9,
+        "2028": 7,
+        "2029": 6,
+        "2030": 3
     },
-    aktualisiertAm: "16.12.2026"
+    aktualisiertAm: "19.12.2026"
 };
 
 (function () {
